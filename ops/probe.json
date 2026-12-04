@@ -1,6 +1,6 @@
 {
   "status": "OK",
-  "last_run_time": "2026-12-03T18:46:00Z",
+  "last_run_time": "2026-12-04T23:51:45Z",
   "duration_seconds": 1.0,
   "freshness": {
     "max_date": "2026-12-07T10:30:00Z",
@@ -56,14 +56,14 @@
   "artifact_links": [
     {
       "label": "workflow_run",
-      "url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47177454435"
+      "url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47450028050"
     }
   ],
   "meta": {
-    "run_id": "47177454435",
-    "run_url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47177454435",
+    "run_id": "47450028050",
+    "run_url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47450028050",
     "workflow": "Scheduled Ops Probe",
     "job": "run-and-emit-probe",
-    "sha": "c8626d947da1e78b576f9093f8bdc38c198c81cb"
+    "sha": "629fe8c2229f1009ebe0a399a00ceeafa8b4f932"
   }
 }
